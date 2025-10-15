@@ -1,0 +1,51 @@
+body{
+    text-align:center;
+}
+.button{
+  height:200px;
+  width:200px;
+  border-style:solid;
+  border-color:black;
+  border-radius: 20%;
+  border-width: 10px;
+  margin:20px;
+}
+.buttons-area{
+    display:flex;
+    justify-content: center;
+}
+.button-yellow{
+    background-color:yellow;
+}
+.button-violet{
+    background-color:violet;
+}
+.button-purple{
+    background-color:purple;
+}
+.button-red{
+    background-color: red;
+}
+.startgame{
+    height:80px;
+    width:200px;
+    border-style: solid;
+    border-top-left-radius:9px;
+    border-bottom-left-radius: 9px;
+    border-top-right-radius: 9px;
+    border-bottom-right-radius: 9px;
+    border-width:4px;
+    background-color:chartreuse;
+    text-align: center;
+    font-style:normal;
+    font-weight:bold;
+    font-size:20px;
+    color:black;
+    cursor: pointer;
+}
+.flash{
+    background-color: white;
+}
+.userflash{
+    background-color:green;
+}
